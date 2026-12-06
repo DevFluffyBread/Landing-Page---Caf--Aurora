@@ -8,23 +8,35 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="cabecalho">
-        <nav class="navegacao" aria-label="Navegação principal">
-            <a class="marca" href="#inicio">Café Aurora</a>
-            <div class="menu">
-                <a href="#cardapio">Cardápio</a>
-                <a href="#local">Localização</a>
+    <header class="barra-navegacao">
+        <nav class="navegacao" aria-label="Navegação">
+            <div class="marca">
+                <a id="marca">Café Aurora</a>
+            </div>
+            <div class="links">
+                <a href="#inicio" class="inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a class="botao" href="#cardapio">Cardápio</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <div class="botao-whatsapp">
+                <input class="whatsapp" type="button" aria-label="WhatsApp" value="WhatsApp">
             </div>
         </nav>
     </header>
 
     <main>
         <section class="inicio" id="inicio">
-            <div class="conteudo-inicio">
-                <p class="etiqueta">Café de especialidade</p>
-                <h1>Comece o seu dia com sabor e carinho</h1>
-                <p>Grãos selecionados, receitas especiais e um ambiente acolhedor esperam por você.</p>
-                <a class="botao" href="#cardapio">Ver cardápio</a>
+            <div class="abertura">
+                <div class="hero-conteudo">
+                    <h1>Bem vindo ao Café Aurora</h1>
+                    <p>Cafés, bebidas e delícias feitas com cuidado, em um ambiente acolhedor para a sua pausa.</p>
+                    <div class="acoes-principais">
+                        <a class="botao" href="#cardapio">Ver cardápio</a>
+                        <a class="botao-como-chegar" href="#local">Como chegar</a>
+                    </div>
+                </div>
+                <img class="fotografia-principal" src="Imagens/hero.jpg" alt="Imagem do Café Aurora, com mesas e cadeiras de madeira, plantas e iluminação aconchegante.">
             </div>
         </section>
 

@@ -1,113 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conheça o Café Aurora, café de especialidade e ambiente acolhedor no centro da cidade.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conheça o Café Aurora e explore nosso cardápio de cafés, doces e salgados.">
     <title>Café Aurora | Café e aconchego</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Inter:wght@400;700&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="barra-navegacao">
-        <nav class="navegacao" aria-label="Navegação">
-            <div class="marca">
-                <a id="marca">Café Aurora</a>
+    <header class="container">
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a class="marca" href="#inicio"><img src="ícones/marca.png" width="48" height="48" alt="">Café Aurora</a>
+            <button class="menu-alternar" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu" hidden>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <div class="links" id="menu-principal">
+                <a class="nav-inicio" href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#contato">Contato</a>
             </div>
-            <div class="links">
-                <a href="#inicio" class="inicio">Início</a>
-                <a href="#sobre" class="sobre">Sobre</a>
-                <a href="#cardapio" class="cardapio">Cardápio</a>
-                <a href="#contato" class="contato">Contato</a>
-            </div>
-            <div class="botao-whatsapp">
-                <a class="whatsapp" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer"> Whatsapp
-                </a>
-            </div>
+            <a class="botao botao-whatsapp" href="https://www.whatsapp.com/">WhatsApp</a>
         </nav>
     </header>
 
     <main>
-        <section class="inicio" id="inicio">
+        <section class="container inicio" id="inicio" aria-labelledby="titulo-inicio">
             <div class="abertura">
                 <div class="hero-conteudo">
-                    <h2>BEM-VINDO</h2>
-                    <h1>Bem-vindo ao Café Aurora</h1>
-                    <p>Cafés, bebidas e delícias feitas com cuidado, em um ambiente acolhedor para a sua pausa.</p>
+                    <p class="boas-vindas">Bem-vindo</p>
+                    <h1 id="titulo-inicio">Bem-vindo ao<br>Café Aurora</h1>
+                    <p class="hero-descricao">Cafés, bebidas e delícias feitas com cuidado, em um ambiente acolhedor para a sua pausa.</p>
                     <div class="acoes-principais">
-                        <a class="botao-cardapio" href="#cardapio">Ver cardápio</a>
-                        <a class="botao-como-chegar" href="#contato">Como chegar</a>
+                        <a class="botao botao-cardapio" href="#cardapio">Ver cardápio <img src="ícones/Ícone · seta para a direita.svg" width="24" height="24" alt=""></a>
+                        <a class="botao botao-contorno" href="#contato">Como chegar</a>
                     </div>
                 </div>
-                <img class="fotografia-principal" src="Imagens/hero.jpg" alt="Imagem do Café Aurora, com mesas e cadeiras de madeira, plantas e iluminação aconchegante.">
+                <img class="fotografia-principal" src="Imagens/hero.jpg" alt="Café e bolo sobre uma mesa no ambiente da cafeteria">
+                <img class="raios" src="ícones/raios.png" width="52" height="52" alt="">
+                <img class="folha" src="ícones/folha.png" width="127" height="144" alt="">
             </div>
         </section>
 
-        <section class="barra-de-destaque">
-            <div class="barra-de-destaque-conteudo">
-                <div class="destaque">
-                    <img class="icone-cafe" src="ícones/Ícone · Cafés especiais.svg">
-                    <p>Cafés especiais</p>
-                </div>
-            <div class="divisor"></div>
-                <div class="destaque">
-                    <img class="icone-doces" src="ícones/Ícone · Doces e bolos artesanais.svg">
-                    <p>Doces artesanais</p>
-                </div>
-            <div class="divisor"></div>
-                <div class="destaque">
-                    <img class="icone-salgados" src="ícones/Ícone · Salgados fresquinhos.svg">
-                    <p>Salgados fresquinhos</p>
+        <div class="container destaques">
+            <ul class="barra-de-destaque-conteudo" aria-label="Destaques">
+                <li class="destaque"><img src="ícones/Ícone · Cafés especiais.svg" width="46" height="46" alt="">Cafés especiais</li>
+                <li class="destaque"><img src="ícones/Ícone · Doces e bolos artesanais.svg" width="46" height="46" alt="">Doces e bolos artesanais</li>
+                <li class="destaque"><img src="ícones/Ícone · Salgados fresquinhos.svg" width="46" height="46" alt="">Salgados fresquinhos</li>
+            </ul>
+        </div>
+
+        <section class="container secao-sobre" id="sobre" aria-labelledby="titulo-sobre">
+            <div class="sobre-painel">
+                <img class="foto-ambiente" src="Imagens/ambiente.png" alt="Interior ilustrativo da cafeteria com mesas de madeira e luz natural" loading="lazy">
+                <div class="sobre-conteudo">
+                    <h2 id="titulo-sobre">Um lugar para desacelerar</h2>
+                    <p>Aurora é o primeiro café do dia, feito pra quem quer começar devagar</p>
                 </div>
             </div>
         </section>
 
-        <section class="secao-sobre" id="secao-sobre">
-            <div class="sobre-foto">
-                <img class="foto-ambiente" src="Imagens/ambiente.png">
-            </div>
-            <div class="sobre-conteudo">
-                <h2>Um lugar para desacelerar</h2>
-                <p>Aurora é o primeiro café do dia, feito pra quem quer começar devagar</p>
-            </div>
-        </section>
-
-        <section class="cardapio" id="cardapio">
-            <p class="etiqueta">Sabores da casa</p>
-            <h2>Nosso cardápio</h2>
+        <section class="cardapio" id="cardapio" aria-labelledby="titulo-cardapio">
+            <div class="container">
+                <div class="cardapio-texto">
+                    <h2 id="titulo-cardapio">Nosso cardápio</h2>
+                    <p>Explore as opções do Café Aurora</p>
+                </div>
             <div class="lista-cardapio">
                 <article class="item-cardapio">
-                    <h3>Café preto</h3>
-                    <p>Preparado na hora.</p>
-                    <strong>R$ 3,00</strong>
+                    <img class="foto-capuccino" src="Imagens/cappuccino.png" alt="Cappuccino">
+                    <h3 class="nome-item">Cappuccino</h3>
+                    <p class="descricao-item">Espresso com leite vaporizado e uma camada de espuma.</p>
+                    <p class="preco">Preço a informar</p>
                 </article>
                 <article class="item-cardapio">
-                    <h3>Café com leite</h3>
-                    <p>Café forte com leite cremoso.</p>
-                    <strong>R$ 4,00</strong>
+                    <img class="foto-bolo-de-chocolate" src="Imagens/bolo-de-chocolate.png" alt="Bolo de chocolate">
+                    <h3 class="nome-item">Bolo de chocolate</h3>
+                    <p class="descricao-item">Fatia de bolo de chocolate com recheio cremoso.</p>
+                    <p class="preco">Preço a informar</p>
                 </article>
                 <article class="item-cardapio">
-                    <h3>Cappuccino</h3>
-                    <p>Espresso, leite vaporizado e espuma.</p>
-                    <strong>R$ 5,00</strong>
+                    <img class="foto-croissant" src="Imagens/croissant.png" alt="Croissant">
+                    <h3 class="nome-item">Croissant</h3>
+                    <p class="descricao-item">Massa amanteigada e folhada, dourada e crocante.</p>
+                    <p class="preco">Preço a informar</p>
                 </article>
+                <article class="item-cardapio">
+                    <img class="foto-cafe-gelado" src="Imagens/cafe-gelado.png" alt="Café gelado">
+                    <h3 class="nome-item">Café gelado</h3>
+                    <p class="descricao-item">Espresso com leite e gelo, servido em camadas.</p>
+                    <p class="preco">Preço a informar</p>
+                </article>
+            </div>
+                <div class="cardapio-acao">
+                    <a class="botao botao-contorno" href="cardapio.html">Ver cardápio completo</a>
+                </div>
             </div>
         </section>
 
-        <section class="contato" id="contato">
-            <div>
-                <p class="etiqueta">Venha nos visitar</p>
-                <h2>Localização</h2>
-                <address>
-                    Rua das Flores, 123 - Centro<br>
-                    Segunda a sexta, das 8h às 20h
-                </address>
+        <section class="container contato" id="contato" aria-labelledby="titulo-visite">
+            <div class="visite-painel">
+                <div>
+                    <h2 id="titulo-visite">Visite o<br>Café Aurora</h2>
+                    <dl class="visite-dados">
+                        <div><dt>Endereço</dt><dd>Endereço a informar</dd></div>
+                        <div><dt>Horários</dt><dd>Seg. a sáb., 8h às 19h<br>Dom., 9h às 14h</dd></div>
+                        <div><dt>WhatsApp</dt><dd><a href="https://www.whatsapp.com/" aria-label="Abrir WhatsApp, número fictício">+55 (85) 9XXXX-XXXX</a></dd></div>
+                    </dl>
+                </div>
+                <figure class="mapa">
+                    <img src="ícones/mapa.png" alt="" loading="lazy">
+                    <figcaption>Mapa ilustrativo</figcaption>
+                </figure>
             </div>
-            <a class="botao botao-secundario" href="https://www.google.com/maps/search/?api=1&query=Rua+das+Flores+123+Centro" target="_blank" rel="noopener noreferrer">Abrir no mapa</a>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Café Aurora. Todos os direitos reservados.</p>
+    <footer class="container">
+        <div class="rodape">
+            <a href="#inicio" class="rodape-marca">Café Aurora</a>
+            <p>Horários e WhatsApp fictícios para demonstração</p>
+            <img src="ícones/instagram.png" width="26" height="26" alt="Instagram — perfil a confirmar">
+        </div>
     </footer>
+    <script>
+        const navegacao = document.querySelector('.navegacao');
+        const alternarMenu = navegacao.querySelector('.menu-alternar');
+        const telaCompacta = window.matchMedia('(max-width: 1024px)');
+
+        function definirMenu(aberto) {
+            navegacao.classList.toggle('menu-aberto', aberto);
+            alternarMenu.setAttribute('aria-expanded', String(aberto));
+            alternarMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+        }
+
+        function ajustarNavegacao() {
+            definirMenu(false);
+            alternarMenu.hidden = !telaCompacta.matches;
+        }
+
+        alternarMenu.addEventListener('click', () => {
+            definirMenu(alternarMenu.getAttribute('aria-expanded') === 'false');
+        });
+
+        document.getElementById('menu-principal').addEventListener('click', (evento) => {
+            if (telaCompacta.matches && evento.target.closest('a')) {
+                definirMenu(false);
+                alternarMenu.focus({ preventScroll: true });
+            }
+        });
+
+        navegacao.addEventListener('keydown', (evento) => {
+            if (evento.key === 'Escape' && navegacao.classList.contains('menu-aberto')) {
+                definirMenu(false);
+                alternarMenu.focus();
+            }
+        });
+
+        telaCompacta.addEventListener('change', ajustarNavegacao);
+        ajustarNavegacao();
+        navegacao.classList.add('menu-pronto');
+    </script>
 </body>
 </html>

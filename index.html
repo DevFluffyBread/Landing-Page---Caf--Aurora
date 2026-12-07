@@ -28,7 +28,7 @@
                 <a href="#cardapio">Cardápio</a>
                 <a href="#contato">Contato</a>
             </div>
-            <a class="botao botao-whatsapp" href="https://www.whatsapp.com/">WhatsApp</a>
+            <a class="botao botao-whatsapp" href="#whatsapp-demo">WhatsApp</a>
         </nav>
     </header>
 
@@ -45,7 +45,6 @@
                     </div>
                 </div>
                 <img class="fotografia-principal" src="img/hero.webp" fetchpriority="high" alt="Café e bolo sobre uma mesa no ambiente da cafeteria">
-                <img class="raios" src="icons/raios.webp" width="52" height="52" alt="" loading="lazy">
                 <img class="folha" src="icons/folha.webp" width="127" height="144" alt="" loading="lazy">
             </div>
         </section>
@@ -111,15 +110,14 @@
                 <div>
                     <h2 id="titulo-visite">Visite o<br>Café Aurora</h2>
                     <dl class="visite-dados">
-                        <div><dt>Endereço</dt><dd>Endereço a informar</dd></div>
+                        <div><dt>Endereço</dt><dd>Rua das Flores, 123 · Aldeota, Fortaleza - CE</dd></div>
                         <div><dt>Horários</dt><dd>Seg. a sáb., 8h às 19h<br>Dom., 9h às 14h</dd></div>
-                        <div><dt>WhatsApp</dt><dd><a href="https://www.whatsapp.com/" aria-label="Abrir WhatsApp, número fictício">+55 (85) 9XXXX-XXXX</a></dd></div>
+                        <div id="whatsapp-demo" tabindex="-1"><dt>WhatsApp</dt><dd>Contato de demonstração. Nenhuma mensagem será enviada.</dd></div>
                     </dl>
                 </div>
-                <figure class="mapa">
-                    <img src="icons/mapa.webp" alt="" loading="lazy">
-                    <figcaption>Mapa ilustrativo</figcaption>
-                </figure>
+                <div class="mapa">
+                    <iframe title="Mapa do bairro Aldeota, Fortaleza" src="https://maps.google.com/maps?q=Aldeota%2C%20Fortaleza%20-%20CE&amp;t=m&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
             </div>
         </section>
     </main>
@@ -127,8 +125,8 @@
     <footer class="container">
         <div class="rodape">
             <a href="#inicio" class="rodape-marca">Café Aurora</a>
-            <p>Horários, WhatsApp e preços ilustrativos</p>
-            <img src="icons/instagram.webp" width="26" height="26" alt="Instagram — perfil a confirmar" loading="lazy">
+            <p>Dados fictícios para demonstração</p>
+            <p class="rodape-instagram"><img src="icons/instagram.webp" width="26" height="26" alt="Instagram" loading="lazy"> @cafeaurora.demo</p>
         </div>
     </footer>
     <script src="menu.js"></script>

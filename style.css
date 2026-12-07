@@ -158,12 +158,6 @@ a:focus-visible {
   border-radius: 142px 54px 54px 196px;
   object-fit: cover;
 }
-.raios {
-  position: absolute;
-  left: -30px;
-  top: 15px;
-  pointer-events: none;
-}
 .folha {
   position: absolute;
   right: -30px;
@@ -332,20 +326,25 @@ main.cardapio {
   border-radius: 26px;
   background: #e8e9da;
 }
-.mapa img {
+.mapa iframe {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  border: 0;
 }
-.mapa figcaption {
-  position: absolute;
-  left: 20px;
-  bottom: 20px;
-  padding: 12px 17px;
-  border-radius: 15px;
-  background: #fff9f2;
-  font-size: 16px;
-  font-weight: 700;
+
+.rodape-instagram {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 440px) {
+  .rodape .rodape-instagram {
+    grid-row: 1;
+    grid-column: 2;
+    font-size: 13px;
+  }
 }
 
 .rodape {
@@ -397,9 +396,6 @@ main.cardapio {
   .fotografia-principal {
     height: clamp(260px, 62vw, 440px);
     border-radius: 84px 36px 36px 106px;
-  }
-  .raios {
-    top: 6px;
   }
   .folha {
     top: auto;
@@ -652,11 +648,6 @@ main.cardapio {
     grid-area: foto;
     top: -10px;
     bottom: auto;
-  }
-
-  .raios {
-    grid-area: texto;
-    top: -14px;
   }
 }
 

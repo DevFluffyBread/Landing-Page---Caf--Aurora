@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Veja o cardápio do Café Aurora: cafés, bolos e salgados feitos com cuidado.">
     <title>Cardápio | Café Aurora</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Inter:wght@400;700&display=swap">
     <link rel="stylesheet" href="style.css">
@@ -10,7 +11,7 @@
 <body>
     <header class="container">
         <nav class="navegacao" aria-label="Navegação principal">
-            <a class="marca" href="index.html"><img src="ícones/marca.png" width="48" height="48" alt="">Café Aurora</a>
+            <a class="marca" href="index.html"><img src="icons/marca.webp" width="48" height="48" alt="" loading="lazy">Café Aurora</a>
             <a class="botao botao-contorno" href="index.html#cardapio">Voltar ao início</a>
         </nav>
     </header>
@@ -18,34 +19,77 @@
         <div class="container">
             <div class="cardapio-texto">
                 <h1>Nosso cardápio</h1>
-                <p>Explore as opções do Café Aurora</p>
+                <p>Explore as opções do Café Aurora. Preços ilustrativos.</p>
             </div>
-            <div class="lista-cardapio">
-                <article class="item-cardapio">
-                    <img class="foto-capuccino" src="Imagens/cappuccino.png" alt="Cappuccino">
-                    <h3 class="nome-item">Cappuccino</h3>
-                    <p class="descricao-item">Espresso com leite vaporizado e uma camada de espuma.</p>
-                    <p class="preco">Preço a informar</p>
-                </article>
-                <article class="item-cardapio">
-                    <img class="foto-bolo-de-chocolate" src="Imagens/bolo-de-chocolate.png" alt="Bolo de chocolate">
-                    <h3 class="nome-item">Bolo de chocolate</h3>
-                    <p class="descricao-item">Fatia de bolo de chocolate com recheio cremoso.</p>
-                    <p class="preco">Preço a informar</p>
-                </article>
-                <article class="item-cardapio">
-                    <img class="foto-croissant" src="Imagens/croissant.png" alt="Croissant">
-                    <h3 class="nome-item">Croissant</h3>
-                    <p class="descricao-item">Massa amanteigada e folhada, dourada e crocante.</p>
-                    <p class="preco">Preço a informar</p>
-                </article>
-                <article class="item-cardapio">
-                    <img class="foto-cafe-gelado" src="Imagens/cafe-gelado.png" alt="Café gelado">
-                    <h3 class="nome-item">Café gelado</h3>
-                    <p class="descricao-item">Espresso com leite e gelo, servido em camadas.</p>
-                    <p class="preco">Preço a informar</p>
-                </article>
-            </div>
+            <section class="cardapio-categoria" aria-labelledby="titulo-cafes">
+                <h2 id="titulo-cafes">Cafés</h2>
+                <div class="lista-cardapio">
+                    <article class="item-cardapio">
+                        <img src="img/espresso.webp" alt="Espresso" loading="lazy">
+                        <h3 class="nome-item">Espresso</h3>
+                        <p class="descricao-item">Café de sabor intenso, extraído na hora.</p>
+                        <p class="preco">R$ 7,00</p>
+                    </article>
+                    <article class="item-cardapio">
+                        <img src="img/cappuccino.webp" alt="Cappuccino" loading="lazy">
+                        <h3 class="nome-item">Cappuccino</h3>
+                        <p class="descricao-item">Espresso com leite vaporizado e uma camada de espuma.</p>
+                        <p class="preco">R$ 12,00</p>
+                    </article>
+                    <article class="item-cardapio">
+                        <img src="img/cafe-gelado.webp" alt="Café gelado" loading="lazy">
+                        <h3 class="nome-item">Café gelado</h3>
+                        <p class="descricao-item">Espresso com leite e gelo, servido em camadas.</p>
+                        <p class="preco">R$ 14,00</p>
+                    </article>
+                </div>
+            </section>
+            <section class="cardapio-categoria" aria-labelledby="titulo-doces">
+                <h2 id="titulo-doces">Doces</h2>
+                <div class="lista-cardapio">
+                    <article class="item-cardapio">
+                        <img src="img/bolo-de-chocolate.webp" alt="Bolo de chocolate" loading="lazy">
+                        <h3 class="nome-item">Bolo de chocolate</h3>
+                        <p class="descricao-item">Fatia de bolo de chocolate com recheio cremoso.</p>
+                        <p class="preco">R$ 15,00</p>
+                    </article>
+                    <article class="item-cardapio">
+                        <img src="img/brownie.webp" alt="Brownie" loading="lazy">
+                        <h3 class="nome-item">Brownie</h3>
+                        <p class="descricao-item">Brownie de chocolate com casquinha fina e miolo macio.</p>
+                        <p class="preco">R$ 11,00</p>
+                    </article>
+                    <article class="item-cardapio">
+                        <img src="img/bolo-de-cenoura.webp" alt="Bolo de cenoura" loading="lazy">
+                        <h3 class="nome-item">Bolo de cenoura</h3>
+                        <p class="descricao-item">Fatia de bolo de cenoura com cobertura de chocolate.</p>
+                        <p class="preco">R$ 12,00</p>
+                    </article>
+                </div>
+            </section>
+            <section class="cardapio-categoria" aria-labelledby="titulo-salgados">
+                <h2 id="titulo-salgados">Salgados</h2>
+                <div class="lista-cardapio">
+                    <article class="item-cardapio">
+                        <img src="img/croissant.webp" alt="Croissant" loading="lazy">
+                        <h3 class="nome-item">Croissant</h3>
+                        <p class="descricao-item">Massa amanteigada e folhada, dourada e crocante.</p>
+                        <p class="preco">R$ 12,00</p>
+                    </article>
+                    <article class="item-cardapio">
+                        <img src="img/pao-de-queijo.webp" alt="Pão de queijo" loading="lazy">
+                        <h3 class="nome-item">Pão de queijo</h3>
+                        <p class="descricao-item">Pão de queijo assado, crocante por fora e macio por dentro.</p>
+                        <p class="preco">R$ 7,00</p>
+                    </article>
+                    <article class="item-cardapio">
+                        <img src="img/tostado-de-queijo.webp" alt="Tostado de queijo" loading="lazy">
+                        <h3 class="nome-item">Tostado de queijo</h3>
+                        <p class="descricao-item">Pão dourado na chapa com queijo derretido.</p>
+                        <p class="preco">R$ 15,00</p>
+                    </article>
+                </div>
+            </section>
         </div>
     </main>
 </body>

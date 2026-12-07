@@ -659,3 +659,14 @@ main.cardapio {
     top: -14px;
   }
 }
+
+
+.cardapio-categoria + .cardapio-categoria {
+  margin-top: 40px;
+}
+
+.cardapio-categoria h2 {
+  margin-bottom: 16px;
+  font-family: var(--titulo);
+  font-size: clamp(26px, 4vw, 34px);
+}

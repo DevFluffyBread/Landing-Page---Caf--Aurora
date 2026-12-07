@@ -4,6 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Conheça o Café Aurora e explore nosso cardápio de cafés, doces e salgados.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Café Aurora | Café e aconchego">
+    <meta property="og:description" content="Conheça o Café Aurora e explore nosso cardápio de cafés, doces e salgados.">
+    <meta property="og:image" content="https://cafe-aurora-pied.vercel.app/img/hero.webp">
+    <meta property="og:url" content="https://cafe-aurora-pied.vercel.app/">
     <title>Café Aurora | Café e aconchego</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Inter:wght@400;700&display=swap">
     <link rel="stylesheet" href="style.css">
@@ -11,7 +16,7 @@
 <body>
     <header class="container">
         <nav class="navegacao" aria-label="Navegação principal">
-            <a class="marca" href="#inicio"><img src="ícones/marca.png" width="48" height="48" alt="">Café Aurora</a>
+            <a class="marca" href="#inicio"><img src="icons/marca.webp" width="48" height="48" alt="" loading="lazy">Café Aurora</a>
             <button class="menu-alternar" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu" hidden>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
                     <path d="M4 6h16M4 12h16M4 18h16"/>
@@ -35,27 +40,27 @@
                     <h1 id="titulo-inicio">Bem-vindo ao<br>Café Aurora</h1>
                     <p class="hero-descricao">Cafés, bebidas e delícias feitas com cuidado, em um ambiente acolhedor para a sua pausa.</p>
                     <div class="acoes-principais">
-                        <a class="botao botao-cardapio" href="#cardapio">Ver cardápio <img src="ícones/Ícone · seta para a direita.svg" width="24" height="24" alt=""></a>
+                        <a class="botao botao-cardapio" href="#cardapio">Ver cardápio <img src="icons/icone-seta.svg" width="24" height="24" alt="" loading="lazy"></a>
                         <a class="botao botao-contorno" href="#contato">Como chegar</a>
                     </div>
                 </div>
-                <img class="fotografia-principal" src="Imagens/hero.jpg" alt="Café e bolo sobre uma mesa no ambiente da cafeteria">
-                <img class="raios" src="ícones/raios.png" width="52" height="52" alt="">
-                <img class="folha" src="ícones/folha.png" width="127" height="144" alt="">
+                <img class="fotografia-principal" src="img/hero.webp" fetchpriority="high" alt="Café e bolo sobre uma mesa no ambiente da cafeteria">
+                <img class="raios" src="icons/raios.webp" width="52" height="52" alt="" loading="lazy">
+                <img class="folha" src="icons/folha.webp" width="127" height="144" alt="" loading="lazy">
             </div>
         </section>
 
         <div class="container destaques">
             <ul class="barra-de-destaque-conteudo" aria-label="Destaques">
-                <li class="destaque"><img src="ícones/Ícone · Cafés especiais.svg" width="46" height="46" alt="">Cafés especiais</li>
-                <li class="destaque"><img src="ícones/Ícone · Doces e bolos artesanais.svg" width="46" height="46" alt="">Doces e bolos artesanais</li>
-                <li class="destaque"><img src="ícones/Ícone · Salgados fresquinhos.svg" width="46" height="46" alt="">Salgados fresquinhos</li>
+                <li class="destaque"><img src="icons/icone-cafes-especiais.svg" width="46" height="46" alt="" loading="lazy">Cafés especiais</li>
+                <li class="destaque"><img src="icons/icone-doces-e-bolos.svg" width="46" height="46" alt="" loading="lazy">Doces e bolos artesanais</li>
+                <li class="destaque"><img src="icons/icone-salgados.svg" width="46" height="46" alt="" loading="lazy">Salgados fresquinhos</li>
             </ul>
         </div>
 
         <section class="container secao-sobre" id="sobre" aria-labelledby="titulo-sobre">
             <div class="sobre-painel">
-                <img class="foto-ambiente" src="Imagens/ambiente.png" alt="Interior ilustrativo da cafeteria com mesas de madeira e luz natural" loading="lazy">
+                <img class="foto-ambiente" src="img/ambiente.webp" alt="Interior ilustrativo da cafeteria com mesas de madeira e luz natural" loading="lazy">
                 <div class="sobre-conteudo">
                     <h2 id="titulo-sobre">Um lugar para desacelerar</h2>
                     <p>Aurora é o primeiro café do dia, feito pra quem quer começar devagar</p>
@@ -71,28 +76,28 @@
                 </div>
             <div class="lista-cardapio">
                 <article class="item-cardapio">
-                    <img class="foto-capuccino" src="Imagens/cappuccino.png" alt="Cappuccino">
+                    <img class="foto-capuccino" src="img/cappuccino.webp" alt="Cappuccino" loading="lazy">
                     <h3 class="nome-item">Cappuccino</h3>
                     <p class="descricao-item">Espresso com leite vaporizado e uma camada de espuma.</p>
-                    <p class="preco">Preço a informar</p>
+                    <p class="preco">R$ 12,00</p>
                 </article>
                 <article class="item-cardapio">
-                    <img class="foto-bolo-de-chocolate" src="Imagens/bolo-de-chocolate.png" alt="Bolo de chocolate">
+                    <img class="foto-bolo-de-chocolate" src="img/bolo-de-chocolate.webp" alt="Bolo de chocolate" loading="lazy">
                     <h3 class="nome-item">Bolo de chocolate</h3>
                     <p class="descricao-item">Fatia de bolo de chocolate com recheio cremoso.</p>
-                    <p class="preco">Preço a informar</p>
+                    <p class="preco">R$ 15,00</p>
                 </article>
                 <article class="item-cardapio">
-                    <img class="foto-croissant" src="Imagens/croissant.png" alt="Croissant">
+                    <img class="foto-croissant" src="img/croissant.webp" alt="Croissant" loading="lazy">
                     <h3 class="nome-item">Croissant</h3>
                     <p class="descricao-item">Massa amanteigada e folhada, dourada e crocante.</p>
-                    <p class="preco">Preço a informar</p>
+                    <p class="preco">R$ 12,00</p>
                 </article>
                 <article class="item-cardapio">
-                    <img class="foto-cafe-gelado" src="Imagens/cafe-gelado.png" alt="Café gelado">
+                    <img class="foto-cafe-gelado" src="img/cafe-gelado.webp" alt="Café gelado" loading="lazy">
                     <h3 class="nome-item">Café gelado</h3>
                     <p class="descricao-item">Espresso com leite e gelo, servido em camadas.</p>
-                    <p class="preco">Preço a informar</p>
+                    <p class="preco">R$ 14,00</p>
                 </article>
             </div>
                 <div class="cardapio-acao">
@@ -112,7 +117,7 @@
                     </dl>
                 </div>
                 <figure class="mapa">
-                    <img src="ícones/mapa.png" alt="" loading="lazy">
+                    <img src="icons/mapa.webp" alt="" loading="lazy">
                     <figcaption>Mapa ilustrativo</figcaption>
                 </figure>
             </div>
@@ -122,8 +127,8 @@
     <footer class="container">
         <div class="rodape">
             <a href="#inicio" class="rodape-marca">Café Aurora</a>
-            <p>Horários e WhatsApp fictícios para demonstração</p>
-            <img src="ícones/instagram.png" width="26" height="26" alt="Instagram — perfil a confirmar">
+            <p>Horários, WhatsApp e preços ilustrativos</p>
+            <img src="icons/instagram.webp" width="26" height="26" alt="Instagram — perfil a confirmar" loading="lazy">
         </div>
     </footer>
     <script src="menu.js"></script>
